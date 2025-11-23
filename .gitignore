@@ -1,0 +1,35 @@
+# 依赖文件
+Gemfile.lock
+vendor/
+
+# 构建输出
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# 编辑器目录和文件
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志文件
+*.log
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# 其他
+.cache/
+.tmp/
+.travis.yml
+.jshintrc
+.eslintrc
